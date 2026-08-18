@@ -1,0 +1,16 @@
+{
+    "id": "iosSwipeBar",
+    "name": "iOS Swipe Bar",
+    "description": "An iOS-style home indicator or Pixel navigation bar",
+    "version": "1.0.0",
+    "author": "You",
+    "icon": "gesture",
+    "type": "daemon",
+    "component": "./SwipeBar.qml",
+    "settings": "./Settings.qml",
+    "requires_dms": ">=1.2.0",
+    "permissions": ["settings_read", "settings_write"],
+    "settings_defaults": {
+        "usePixelNav": false
+    }
+}
